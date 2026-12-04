@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-memorymesh",
+ "component": "memorymesh",
+ "description": "MemoryMesh: governed agent memory store",
+ "recorded_at": "2026-12-04T12:19:07.221525Z",
+ "command": "python3 -m pytest -q cain-microservices/memorymesh",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 4 passed in 1.26s ===============================",
+ "evidence_sha256": "027376e6942d17dfc07468f6e1af1f6870de61468833da6bc5286687dc755567",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
